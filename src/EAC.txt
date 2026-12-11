@@ -1,0 +1,3 @@
+:Prompt P,S,I,N
+:(P-S)*(I*(1+I)^N)/((1+I)^N-1)+S*I->E
+:Disp "EAC=",E

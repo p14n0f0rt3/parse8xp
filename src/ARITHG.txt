@@ -1,0 +1,5 @@
+:Prompt G,I,N
+:G*((1+I)^N-I*N-1)/(I^2*(1+I)^N)->P
+:G*(1/I-N/((1+I)^N-1))->A
+:Disp "PG=",P
+:Disp "AG=",A

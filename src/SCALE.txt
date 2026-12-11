@@ -1,0 +1,5 @@
+:Prompt C1,Q1,Q2,X,I1,I2
+:C1*(Q2/Q1)^X->S
+:S*(I2/I1)->T
+:Disp "BASE COST=",S
+:Disp "INDEXED=",T

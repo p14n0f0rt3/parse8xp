@@ -1,0 +1,3 @@
+:Prompt C,S,Q
+:(C-S)/Q->L
+:Disp "LEVL COST=",L

@@ -1,0 +1,8 @@
+:Prompt A,I,G,N
+:If I=G
+:Then
+:A*N*(1+I)^(-1)->P
+:Else
+:A*(1-(1+G)^N*(1+I)^(-N))/(I-G)->P
+:End
+:Disp "PW (1 PER BEFORE):",P

@@ -1,0 +1,7 @@
+:Prompt I,F,G
+:(I-F)/(1+F)->R
+:I+F+I*F->M
+:(1+I)/(1+G)-1->O
+:Disp "REAL I'=",R
+:Disp "CURR I=",M
+:Disp "GROWTH IO=",O

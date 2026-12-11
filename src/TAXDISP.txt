@@ -1,0 +1,7 @@
+:Prompt I,T,B,S
+:I*(1-T)->A
+:T*(B-S)->E
+:S*(1-T)+B*T->V
+:Disp "AFTER-TAX I:",A
+:Disp "DISP TAX EFF:",E
+:Disp "NET SALVAGE:",V
